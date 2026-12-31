@@ -1,0 +1,1 @@
+# Sin dependencias Python de terceros. Requiere ffmpeg y ffprobe del sistema.
