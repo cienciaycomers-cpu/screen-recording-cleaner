@@ -1,0 +1,4 @@
+interface:
+  display_name: "Limpiar Grabaciones"
+  short_description: "Limpia grabaciones locales con FFmpeg"
+  default_prompt: "Usa $limpiar-grabaciones para inspeccionar y limpiar estas grabaciones locales, conservando audio y originales."
